@@ -156,7 +156,8 @@ This project demonstrates the effectiveness of deep learning-based multimodal an
 
 👨‍💻 Author
 
-L. Nikhil
-GitHub: https://github.com/Nikhil16722
+P. Kaustubh
+GitHub: https://github.com/Kaubsy
 
 ⭐ If you like this project, give it a star!
+
